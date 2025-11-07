@@ -1,11 +1,10 @@
-import './App.css'
-import ExampleContainer from './containers/exampleContainer'
+import EntradaContainer from './containers/entradaContainer'
 
 function App() {
 
   return (
     <>
-      <ExampleContainer ></ExampleContainer>
+      <EntradaContainer />
     </>
   )
 }
